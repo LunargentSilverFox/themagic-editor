@@ -1,0 +1,52 @@
+{
+  "project_schema": 1,
+  "catalog_id": "themagic:beta1",
+  "namespace": "example",
+  "spells": {
+    "example:training_mark": {
+      "schema": 1,
+      "nodes": {
+        "windup": {
+          "stage": "windup",
+          "start": {
+            "components": [
+              {
+                "type": "themagic:trait",
+                "params": {
+                  "target": "caster",
+                  "id": "example:marked",
+                  "duration_ticks": 200
+                }
+              }
+            ]
+          }
+        }
+      },
+      "display_name": "练习标记",
+      "entry": "windup"
+    }
+  },
+  "spellbooks": {
+    "themagic:fire": {
+      "schema": 1,
+      "bindings": {
+        "AA": "themagic:fire_domain",
+        "AAA": "themagic:fire_spray",
+        "AW": "themagic:fire_blast",
+        "DA": "themagic:fire_ignite",
+        "DW": "themagic:fire_smelt",
+        "S": "themagic:fire_aura",
+        "SA": "themagic:fire_scorch",
+        "SS": "themagic:fire_aura_2",
+        "SW": "themagic:fire_storm",
+        "W": "themagic:fire_trace",
+        "WS": "themagic:fire_slam",
+        "WSW": "themagic:fire_rise",
+        "WW": "themagic:fire_rush",
+        "WD": "example:training_mark"
+      }
+    }
+  },
+  "layouts": {},
+  "descriptors": []
+}
